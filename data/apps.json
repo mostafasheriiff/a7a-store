@@ -1,0 +1,149 @@
+{
+  "store": {
+    "name": "A7A Store",
+    "shortTag": "LAB & APK HUB",
+    "tagline": "Early builds, Android APKs, and experimental projects — built to test with friends.",
+    "githubRepo": "mostafasheriiff/a7a-store",
+    "githubUser": "mostafasheriiff",
+    "autoDiscoverReleases": true,
+    "hideSamplesWhenRealAppsExist": false
+  },
+  "apps": [
+    {
+      "id": "orbit-player",
+      "name": "Orbit Player",
+      "tagline": "Sample template — replace with your first real Android APK release.",
+      "description": "This is a starter template card showing how an Android app listing looks inside A7A Store. Upload an .apk file to GitHub Releases and either match the release tag prefix (orbit-player-v*) or replace this entry in data/apps.json with your real project.",
+      "category": "Apps",
+      "channel": "BETA",
+      "platform": "Android APK",
+      "minAndroid": "Android 8.0+",
+      "packageName": "com.a7a.sample.orbit",
+      "developer": "Mostafa",
+      "version": "v0.4.2-beta",
+      "size": "18.4 MB",
+      "updatedAt": "2026-12-28",
+      "downloads": 0,
+      "featured": true,
+      "isSample": true,
+      "icon": "OP",
+      "iconGradient": ["#00f5a0", "#00b4d8"],
+      "screenshots": ["./assets/previews/media-app.svg"],
+      "tags": ["Sample", "Video", "Template"],
+      "sha256": "TEMPLATE — auto-populated or set in data/apps.json",
+      "releaseTagPrefix": "orbit-player-",
+      "githubRepo": "",
+      "downloadUrl": "",
+      "webUrl": "",
+      "changelog": [
+        {
+          "version": "v0.4.2-beta",
+          "date": "2026-12-28",
+          "notes": "Starter template build. Upload a real APK via GitHub Releases to activate direct downloads, automatic file sizes, and live download counters."
+        }
+      ]
+    },
+    {
+      "id": "drift-arcade",
+      "name": "Drift Arcade",
+      "tagline": "Sample game card — showcase playable APK test builds & changelogs.",
+      "description": "Placeholder game entry demonstrating how game builds appear in A7A Store with release channel badges, phone QR install codes, and bug-report links wired directly to GitHub Issues.",
+      "category": "Games",
+      "channel": "ALPHA",
+      "platform": "Android APK",
+      "minAndroid": "Android 9.0+",
+      "packageName": "com.a7a.sample.drift",
+      "developer": "Mostafa",
+      "version": "v0.1.8-alpha",
+      "size": "42.1 MB",
+      "updatedAt": "2026-12-25",
+      "downloads": 0,
+      "featured": false,
+      "isSample": true,
+      "icon": "DA",
+      "iconGradient": ["#ff6b6b", "#ffb84d"],
+      "screenshots": ["./assets/previews/game-app.svg"],
+      "tags": ["Sample", "Arcade", "60fps"],
+      "sha256": "TEMPLATE — auto-populated or set in data/apps.json",
+      "releaseTagPrefix": "drift-arcade-",
+      "githubRepo": "",
+      "downloadUrl": "",
+      "webUrl": "",
+      "changelog": [
+        {
+          "version": "v0.1.8-alpha",
+          "date": "2026-12-25",
+          "notes": "Starter template card for Android game releases."
+        }
+      ]
+    },
+    {
+      "id": "snapnotes",
+      "name": "SnapNotes",
+      "tagline": "Sample utility card — track versions, notes, and checksums cleanly.",
+      "description": "Placeholder utility entry illustrating a stable release channel, SHA-256 verification copy button, and version history accordion for friends testing updates side by side.",
+      "category": "Tools",
+      "channel": "STABLE",
+      "platform": "Android APK",
+      "minAndroid": "Android 7.0+",
+      "packageName": "com.a7a.sample.notes",
+      "developer": "Mostafa",
+      "version": "v1.0.0",
+      "size": "6.8 MB",
+      "updatedAt": "2026-12-20",
+      "downloads": 0,
+      "featured": false,
+      "isSample": true,
+      "icon": "SN",
+      "iconGradient": ["#38bdf8", "#818cf8"],
+      "screenshots": ["./assets/previews/tool-app.svg"],
+      "tags": ["Sample", "Utility", "Offline"],
+      "sha256": "TEMPLATE — auto-populated or set in data/apps.json",
+      "releaseTagPrefix": "snapnotes-",
+      "githubRepo": "",
+      "downloadUrl": "",
+      "webUrl": "",
+      "changelog": [
+        {
+          "version": "v1.0.0",
+          "date": "2026-12-20",
+          "notes": "Starter template card for lightweight tools and utilities."
+        }
+      ]
+    },
+    {
+      "id": "web-lab",
+      "name": "Web Prototype Slot",
+      "tagline": "Sample web card — link hosted demos, tools, or GitHub repos too.",
+      "description": "A7A Store isn't just for APKs. You can also list browser-based experiments, web apps, or open-source prototypes with an instant Open Demo button and shareable QR code.",
+      "category": "Web",
+      "channel": "DEMO",
+      "platform": "Web App",
+      "minAndroid": "Any Browser",
+      "packageName": "web.a7a.sample",
+      "developer": "Mostafa",
+      "version": "v0.3.0",
+      "size": "Web",
+      "updatedAt": "2026-12-18",
+      "downloads": 0,
+      "featured": false,
+      "isSample": true,
+      "icon": "WL",
+      "iconGradient": ["#34d399", "#fbbf24"],
+      "screenshots": ["./assets/previews/web-app.svg"],
+      "tags": ["Sample", "Web", "Demo"],
+      "sha256": "N/A (Web App)",
+      "releaseTagPrefix": "",
+      "githubRepo": "",
+      "downloadUrl": "",
+      "webUrl": "https://github.com/mostafasheriiff",
+      "changelog": [
+        {
+          "version": "v0.3.0",
+          "date": "2026-12-18",
+          "notes": "Starter template card for live web demos and prototypes."
+        }
+      ]
+    }
+  ]
+}

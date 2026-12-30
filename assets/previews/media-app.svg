@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b161b"/>
+      <stop offset="100%" stop-color="#060a0d"/>
+    </linearGradient>
+    <linearGradient id="ac1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f5a0"/>
+      <stop offset="100%" stop-color="#00b4d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)"/>
+  <circle cx="670" cy="110" r="180" fill="#00f5a0" opacity="0.08"/>
+  <circle cx="130" cy="420" r="160" fill="#00b4d8" opacity="0.07"/>
+  <rect x="64" y="48" width="672" height="404" rx="28" fill="#10181d" stroke="#22323a" stroke-width="2"/>
+  <rect x="96" y="84" width="420" height="248" rx="18" fill="#0a1014" stroke="#1d2c34"/>
+  <rect x="96" y="84" width="420" height="248" rx="18" fill="url(#ac1)" opacity="0.1"/>
+  <circle cx="306" cy="208" r="40" fill="url(#ac1)" opacity="0.92"/>
+  <path d="M297 190L325 208L297 226V190Z" fill="#061014"/>
+  <rect x="122" y="302" width="368" height="8" rx="4" fill="#1e2d35"/>
+  <rect x="122" y="302" width="214" height="8" rx="4" fill="url(#ac1)"/>
+  <circle cx="336" cy="306" r="8" fill="#e6fff6"/>
+  <rect x="540" y="84" width="164" height="72" rx="14" fill="#162127" stroke="#24353e"/>
+  <rect x="556" y="102" width="90" height="10" rx="5" fill="#d4e6ec"/>
+  <rect x="556" y="122" width="124" height="8" rx="4" fill="#46606b"/>
+  <rect x="540" y="172" width="164" height="72" rx="14" fill="#162127" stroke="#24353e"/>
+  <rect x="556" y="190" width="108" height="10" rx="5" fill="#d4e6ec"/>
+  <rect x="556" y="210" width="110" height="8" rx="4" fill="#46606b"/>
+  <rect x="540" y="260" width="164" height="72" rx="14" fill="#162127" stroke="#00f5a0" stroke-opacity="0.45"/>
+  <rect x="556" y="278" width="96" height="10" rx="5" fill="#00f5a0"/>
+  <rect x="556" y="298" width="118" height="8" rx="4" fill="#527580"/>
+  <rect x="96" y="362" width="200" height="16" rx="8" fill="#e2f2f5"/>
+  <rect x="96" y="390" width="320" height="10" rx="5" fill="#5a737d"/>
+  <rect x="614" y="364" width="90" height="36" rx="18" fill="url(#ac1)"/>
+  <text x="659" y="387" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#061014">PLAY</text>
+</svg>

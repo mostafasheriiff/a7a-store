@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest an idea or improvement for A7A Store or any app
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: Which project is this for?
+      placeholder: "e.g. A7A Store or app name"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Describe your idea
+      placeholder: "What would make this better or more fun to test?"
+    validations:
+      required: true

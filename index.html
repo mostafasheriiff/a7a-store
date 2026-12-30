@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07090b" />
+  <title>A7A Store — Private Lab &amp; APK Releases</title>
+  <meta name="description" content="Download beta Android APKs, test early builds, and explore indie projects released by Mostafa on A7A Store." />
+  <meta property="og:title" content="A7A Store — Lab &amp; APK Releases" />
+  <meta property="og:description" content="Early builds, Android APKs, and experimental projects — ready to test with friends." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icon.svg" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('a7a-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#/" class="brand" aria-label="A7A Store home">
+        <img src="./assets/favicon.svg" alt="" class="brand-logo" width="36" height="36" />
+        <div class="brand-text">
+          <span class="brand-name" id="brandName">A7A Store</span>
+          <span class="brand-tag" id="brandTag">LAB &amp; APK HUB</span>
+        </div>
+      </a>
+
+      <div class="nav-search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input type="search" id="searchInput" class="search-input" placeholder="Search apps, APKs, tags… ( / )" autocomplete="off" aria-label="Search apps" />
+        <kbd class="search-kbd">/</kbd>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost btn-icon-label" id="installGuideBtn" title="How to install APKs on Android">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect>
+            <path d="M12 18h.01"></path>
+          </svg>
+          <span>Install Guide</span>
+        </button>
+
+        <button type="button" class="btn btn-outline btn-icon-label" id="publishGuideBtn" title="How to publish a new APK release">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14"></path>
+            <path d="M5 12h14"></path>
+          </svg>
+          <span>Release</span>
+        </button>
+
+        <button type="button" class="btn btn-ghost icon-only" id="refreshBtn" title="Sync latest GitHub Releases" aria-label="Sync latest GitHub Releases">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path>
+            <path d="M21 3v5h-5"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="btn btn-ghost icon-only" id="themeToggleBtn" title="Toggle light/dark mode" aria-label="Toggle light/dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Hero Spotlight -->
+    <section class="hero" aria-label="Featured">
+      <div class="hero-copy">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span id="syncStatusText">Synced with GitHub Releases</span>
+        </div>
+        <h1 class="hero-title">Fresh builds.<br /><span class="gradient-text">Direct APK drops.</span></h1>
+        <p class="hero-subtitle" id="storeTagline">
+          Early builds, Android APKs, and experimental projects — built to test with friends.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#catalog" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" x2="12" y1="15" y2="3"></line>
+            </svg>
+            Browse Releases
+          </a>
+          <a href="#" id="heroGithubLink" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+            </svg>
+            GitHub Repo
+          </a>
+        </div>
+
+        <div class="stats-row" aria-label="Store statistics">
+          <div class="stat-item">
+            <span class="stat-value" id="statApps">0</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-value" id="statReleases">0</span>
+            <span class="stat-label">Builds</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-value" id="statDownloads">0</span>
+            <span class="stat-label">Downloads</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-spotlight" id="featuredSpotlight">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Sample Notice Banner -->
+    <div class="sample-banner" id="sampleBanner" hidden>
+      <div class="sample-banner-content">
+        <span class="badge badge-sample">STARTER</span>
+        <span>
+          Showing template cards so you can preview the layout. Upload your first <code>.apk</code> to
+          <strong>GitHub Releases</strong> and it will appear here automatically.
+        </span>
+      </div>
+      <button type="button" class="btn btn-sm btn-ghost" id="bannerPublishBtn">How to upload →</button>
+    </div>
+
+    <!-- Mobile Search -->
+    <div class="mobile-search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.3-4.3"></path>
+      </svg>
+      <input type="search" id="mobileSearchInput" class="search-input" placeholder="Search apps, APKs, tags…" autocomplete="off" aria-label="Search apps" />
+    </div>
+
+    <!-- Catalog Filter Toolbar -->
+    <section id="catalog" class="catalog-section" aria-label="App catalog">
+      <div class="toolbar">
+        <div class="filter-pills" id="categoryPills" role="tablist" aria-label="Categories">
+          <button type="button" class="pill active" data-category="All" role="tab" aria-selected="true">All</button>
+          <button type="button" class="pill" data-category="Apps" role="tab" aria-selected="false">Apps</button>
+          <button type="button" class="pill" data-category="Games" role="tab" aria-selected="false">Games</button>
+          <button type="button" class="pill" data-category="Tools" role="tab" aria-selected="false">Tools</button>
+          <button type="button" class="pill" data-category="Web" role="tab" aria-selected="false">Web</button>
+        </div>
+
+        <div class="toolbar-right">
+          <label class="select-wrap" aria-label="Filter by channel">
+            <select id="channelFilter" class="select-control">
+              <option value="All">All Channels</option>
+              <option value="STABLE">Stable</option>
+              <option value="BETA">Beta</option>
+              <option value="ALPHA">Alpha</option>
+              <option value="DEMO">Demo / Web</option>
+            </select>
+          </label>
+          <label class="select-wrap" aria-label="Sort projects">
+            <select id="sortSelect" class="select-control">
+              <option value="featured">Sort: Featured</option>
+              <option value="newest">Sort: Newest</option>
+              <option value="downloads">Sort: Downloads</option>
+              <option value="name">Sort: Name (A–Z)</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="result-meta">
+        <span id="resultCount">Loading catalog…</span>
+        <button type="button" class="link-btn" id="clearFiltersBtn" hidden>Reset filters</button>
+      </div>
+
+      <div class="apps-grid" id="appsGrid">
+        <!-- App cards injected here -->
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <div class="empty-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+            <path d="M8 11h6"></path>
+          </svg>
+        </div>
+        <h3>No matching projects</h3>
+        <p>Try a different search term or reset your active filters.</p>
+        <button type="button" class="btn btn-outline" id="emptyResetBtn">Show all projects</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/favicon.svg" alt="" width="24" height="24" />
+        <span><strong>A7A Store</strong> · Free forever on GitHub Pages &amp; Releases</span>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="link-btn" id="footerInstallBtn">Install APK Guide</button>
+        <button type="button" class="link-btn" id="footerReleaseBtn">Publish Guide</button>
+        <a href="#" id="footerBugLink" target="_blank" rel="noopener noreferrer">Report Bug</a>
+        <a href="#" id="footerGithubLink" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- App Detail Modal -->
+  <div class="modal-backdrop" id="appModalBackdrop" hidden>
+    <div class="modal modal-lg" role="dialog" aria-modal="true" aria-labelledby="modalAppTitle" id="appModal">
+      <button type="button" class="modal-close" data-close-modal="appModalBackdrop" aria-label="Close details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+      <div id="appModalContent" class="modal-scroll">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Install Guide Modal -->
+  <div class="modal-backdrop" id="installModalBackdrop" hidden>
+    <div class="modal modal-md" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+      <button type="button" class="modal-close" data-close-modal="installModalBackdrop" aria-label="Close install guide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+      <div class="modal-scroll modal-pad">
+        <div class="modal-eyebrow">ANDROID SIDELOAD GUIDE</div>
+        <h2 id="installModalTitle" class="modal-heading">How to install APKs from A7A Store</h2>
+        <p class="modal-lead">Takes less than 30 seconds on any Android phone. No root or extra store app required.</p>
+
+        <ol class="steps-list">
+          <li>
+            <span class="step-num">1</span>
+            <div>
+              <strong>Download the APK</strong>
+              <p>Tap <em>Download APK</em> on any app card (or scan its QR code from your phone camera). Wait for the <code>.apk</code> file to finish downloading.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div>
+              <strong>Allow your browser to install apps</strong>
+              <p>Open the downloaded file. If Android shows a security prompt, tap <strong>Settings → Allow from this source</strong>, then go back.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div>
+              <strong>Tap Install (Play Protect note)</strong>
+              <p>For brand-new test builds, Google Play Protect may say "Unrecognized app." Tap <strong>More details → Install anyway</strong> to continue.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <div>
+              <strong>Add A7A Store to your home screen</strong>
+              <p>In Chrome on Android, open the menu (⋮) and tap <strong>Install app / Add to Home screen</strong> so you can grab future updates in one tap.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="tip-box">
+          <strong>Found a bug?</strong> Open the app's card and hit <em>Report Bug</em> — it sends the issue directly to the project tracker with your device details.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Publish / Developer Guide Modal -->
+  <div class="modal-backdrop" id="publishModalBackdrop" hidden>
+    <div class="modal modal-md" role="dialog" aria-modal="true" aria-labelledby="publishModalTitle">
+      <button type="button" class="modal-close" data-close-modal="publishModalBackdrop" aria-label="Close publish guide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+      <div class="modal-scroll modal-pad">
+        <div class="modal-eyebrow">ZERO-COST WORKFLOW</div>
+        <h2 id="publishModalTitle" class="modal-heading">How to release a new APK</h2>
+        <p class="modal-lead">A7A Store pulls releases straight from GitHub — no server, no database, $0 forever.</p>
+
+        <div class="guide-card">
+          <h3>Option A — Upload in Browser (Easiest)</h3>
+          <ol class="mini-steps">
+            <li>Open your repo's <a id="guideReleasesLink" href="#" target="_blank" rel="noopener noreferrer"><strong>Releases page →</strong></a> and click <strong>Draft a new release</strong>.</li>
+            <li>Create a tag like <code>my-app-v1.0.0</code> and give the release a title.</li>
+            <li>Drag &amp; drop your <code>.apk</code> file (up to <strong>2 GB</strong>!) and write short release notes.</li>
+            <li>Click <strong>Publish release</strong> — A7A Store shows it automatically!</li>
+          </ol>
+        </div>
+
+        <div class="guide-card">
+          <h3>Option B — Publish from Terminal</h3>
+          <div class="code-block">
+            <code id="cliSnippet">gh release create my-app-v1.0.0 ./app-release.apk -R mostafasheriiff/a7a-store --title "My App v1.0.0" --notes "First test build!"</code>
+            <button type="button" class="copy-chip" data-copy-target="cliSnippet">Copy</button>
+          </div>
+        </div>
+
+        <div class="guide-card">
+          <h3>Customize Icons, Descriptions &amp; Screenshots</h3>
+          <p class="muted-text">
+            Edit <code>data/apps.json</code> directly on GitHub to add custom icons, screenshots, package IDs, SHA-256 hashes, categories, and tag prefixes (e.g. <code>"releaseTagPrefix": "my-app-"</code>) so every future build groups under the same app card.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Screenshot Lightbox -->
+  <div class="modal-backdrop lightbox-backdrop" id="lightboxBackdrop" hidden>
+    <button type="button" class="modal-close" data-close-modal="lightboxBackdrop" aria-label="Close screenshot preview">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 6 6 18"></path>
+        <path d="m6 6 12 12"></path>
+      </svg>
+    </button>
+    <img id="lightboxImg" src="" alt="Screenshot preview" class="lightbox-img" />
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="./assets/vendor/qrcode.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

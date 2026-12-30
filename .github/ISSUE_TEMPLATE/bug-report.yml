@@ -1,0 +1,30 @@
+name: Bug Report
+description: Report a bug or crash in an A7A Store app build
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App Name & Version
+      placeholder: "e.g. Orbit Player v0.4.2-beta"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone Model & Android Version
+      placeholder: "e.g. Samsung S23 / Android 15"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened & how to reproduce?
+      placeholder: "1. Opened the app\n2. Tapped on ...\n3. It crashed / glitched"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or extra notes (optional)
